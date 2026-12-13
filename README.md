@@ -1,4 +1,3 @@
-# In-Memory-File-System-Simulator
 # In-Memory File System Simulator
 
 A command-line simulator of basic operating-system file operations. The file system lives entirely in memory (RAM), so everything is cleared when the program exits.
